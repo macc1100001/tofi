@@ -1,0 +1,16 @@
+# Todo finder in source code
+
+A simple terminal utility to show all the TODOs in a source code file
+or directory.
+
+Compiling
+```
+gcc -Werror -Wall -pedantic tofi.c -o tofi
+```
+
+Onl C source and header files are supported (.c and .h) 
+
+Usage
+```
+tofi \[OPTIONS\] \[FILE\]
+```

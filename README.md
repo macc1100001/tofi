@@ -8,7 +8,7 @@ Compiling
 gcc -Werror -Wall -pedantic tofi.c -o tofi
 ```
 
-Onl C source and header files are supported (.c and .h) 
+Only C source and header files are supported (.c and .h) 
 
 Usage
 ```

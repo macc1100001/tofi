@@ -5,12 +5,12 @@ or directory.
 
 Compiling
 ```
-gcc -Werror -Wall -pedantic tofi.c -o tofi
+gcc -Werror -Wextra -Wall -pedantic -std=c99 tofi.c -o tofi
 ```
 
 Only C source and header files are supported (.c and .h) 
 
 Usage
 ```
-tofi \[OPTIONS\] \[FILE\]
+tofi [OPTIONS] [FILE]
 ```
